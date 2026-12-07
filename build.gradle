@@ -64,6 +64,9 @@ tasks.withType(JavaCompile).configureEach {
 tasks.withType(Jar).configureEach {
     preserveFileTimestamps = false
     reproducibleFileOrder = true
+    from(rootProject.file('LICENSE')) {
+        into 'META-INF'
+    }
     manifest.attributes(
         'Specification-Title': mod_name,
         'Specification-Vendor': mod_authors,
