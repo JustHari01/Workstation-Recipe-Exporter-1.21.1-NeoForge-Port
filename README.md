@@ -28,4 +28,4 @@ JSON files are saved under `<game directory>/exported_recipes/`. KubeJS scripts 
 
 This port is distributed under GPL-3.0-or-later. See [`LICENSE`](LICENSE).
 
-AI assistance was used in adapting this unofficial port to NeoForge 1.21.1.
+AI assistance was used in adapting this unofficial port to NeoForge 1.21.1 and creating its project icon.
